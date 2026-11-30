@@ -2,11 +2,13 @@ class_name GardenCamera
 extends Camera2D
 ## One-finger pan and pinch zoom. Mouse drag and wheel work in the editor (touch emulation).
 
-@export var min_zoom := 0.7
+## TEST value so the whole garden fits on screen. Game value: 0.7.
+@export var min_zoom := 0.2
 @export var max_zoom := 2.0
-@export var start_zoom := 1.5
-## Start focus as (x, z) in garden meters. (0, 8) shows the entry area.
-@export var start_world := Vector2(0.0, 8.0)
+## TEST overview of the whole garden. Game value: 1.5.
+@export var start_zoom := 0.24
+## Start focus as (x, z) in garden meters. (0, 0) is the garden center; (0, 8) shows the entry area.
+@export var start_world := Vector2(0.0, 0.0)
 @export var wheel_factor := 1.1
 
 var _touches: Dictionary = {}
