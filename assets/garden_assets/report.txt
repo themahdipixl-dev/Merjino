@@ -1,0 +1,41 @@
+CHECK garden_corner_tower_restored.png           170x364  target W170 H425  dW +0%  dH -14%
+OK    garden_terrace_restored.png                707x463  target W707 H498  dW +0%  dH -7%
+CHECK garden_fountain_restored.png               990x584  target W990 H751  dW +0%  dH -22%
+OK    garden_pergola_restored.png                707x733  target W707 H702  dW +0%  dH +4%
+OK    garden_kiosk_restored.png                  339x459  target W339 H457  dW +0%  dH +0%
+OK    garden_bull_column_restored.png            160x505  target W160 H500  dW +0%  dH +1%
+OK    garden_palace_gate_restored.png            665x695  target W665 H710  dW +0%  dH -2%
+gate interior region removed: 4155 px
+OK    garden_gate_restored.png                   389x513  target W389 H518  dW +0%  dH -1%
+OK    garden_canal_tank_restored.png             226x175  target W226 H171  dW +0%  dH +2%
+OK    garden_canal_v1_restored.png               247x155  target W247 H155  dW +0%  dH +0%
+OK    garden_canal_v2_restored.png               163x105  target W163 H106  dW +0%  dH -1%
+OK    garden_canal_v3_restored.png               148x96  target W148 H98  dW +0%  dH -2%
+OK    garden_canal_v4_restored.png               148x101  target W148 H98  dW +0%  dH +3%
+CHECK garden_cypress_v1_restored.png             120x403  target W120 H477  dW +0%  dH -16%
+CHECK garden_cypress_v2_restored.png             108x341  target W120 H477  dW -10%  dH -29%
+CHECK garden_plane_v1_restored.png               300x453  target W300 H622  dW +0%  dH -27%
+CHECK garden_plane_v2_restored.png               304x456  target W300 H622  dW +1%  dH -27%
+OK    garden_date_palm_v1_restored.png           220x351  target W220 H375  dW +0%  dH -6%
+OK    garden_date_palm_v2_restored.png           195x358  target W220 H375  dW -11%  dH -5%
+CHECK garden_almond_v1_restored.png              240x267  target W240 H367  dW +0%  dH -27%
+CHECK garden_almond_v2_restored.png              279x261  target W240 H367  dW +16%  dH -29%
+OK    garden_bed_v1_restored.png                 311x220  target W311 H220  dW +0%  dH +0%
+OK    garden_bed_v2_restored.png                 312x220  target W311 H220  dW +0%  dH +0%
+CHECK garden_shrub_v1_restored.png               100x106  target W100 H131  dW +0%  dH -19%
+CHECK garden_shrub_v2_restored.png               93x100  target W100 H131  dW -7%  dH -24%
+CHECK garden_lion_v1_restored.png                99x145  target W99 H131  dW +0%  dH +11%
+CHECK garden_lion_v2_restored.png                99x149  target W99 H131  dW +0%  dH +14%
+CHECK garden_pot_restored.png                    80x143  target W80 H160  dW +0%  dH -11%
+CHECK garden_lamp_v1_restored.png                50x108  target W50 H127  dW +0%  dH -15%
+CHECK garden_lamp_v2_restored.png                50x114  target W50 H127  dW +0%  dH -10%
+OK    garden_hedge_v1_restored.png               269x242  target W269 H229  dW +0%  dH +6%
+OK    garden_hedge_v2_restored.png               225x185  target W212 H196  dW +6%  dH -6%
+CHECK garden_hedge_v3_restored.png               257x152  target W255 H220  dW +1%  dH -31%
+OK    garden_wall_short_ax_restored.png          396x322  target W396 H327  dW +0%  dH -2%
+OK    garden_wall_short_az_restored.png          396x319  target W396 H327  dW +0%  dH -2%
+OK    garden_wall_tall_ax_restored.png           396x456  target W396 H474  dW +0%  dH -4%
+OK    garden_wall_tall_az_restored.png           396x447  target W396 H474  dW +0%  dH -6%
+TILE  tile_paving_p1: edge L/R 7.3  T/B 14.5 | wrap jump L/R 6.4 (inner 2.7) T/B 9.4 (inner 4.0) -> SEAM VISIBLE
+TILE  tile_paving_p2: edge L/R 4.3  T/B 5.9 | wrap jump L/R 3.1 (inner 1.8) T/B 4.1 (inner 2.1) -> seamless OK
+TILE  tile_grass_g1: edge L/R 11.7  T/B 16.7 | wrap jump L/R 7.3 (inner 5.0) T/B 16.3 (inner 4.9) -> SEAM VISIBLE

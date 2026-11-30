@@ -1,0 +1,31 @@
+file,id,variant,confidence,note
+190795711_1795847061248681.jpg,corner_tower,,high,
+392802322_1795848413003769.jpg,terrace,,high,
+693396470_1795845492292781.jpg,fountain,,high,
+816949780_1795847675400078.jpg,pergola,,high,
+829010481_1795848975352993.jpg,kiosk,,high,
+879215575_1795849480735322.jpg,bull_column,,medium,single bull on top; spec wants double-bull capital
+90067283_1795844972944833.jpg,palace_gate,,high,
+981309381_1795842579871098.jpg,gate,,high,
+567725178_1795869525916201.jpg,canal_tank,,medium,looks taller than 0.5m and has L-shaped corners; check
+366027831_1795851398828426.jpg,canal,V1,medium,long straight piece
+127116486_1795851720556373.jpg,canal,V2,medium,shorter straight piece
+679078595_1795852080764226.jpg,canal,V3,high,closed end at bottom-right
+88903295_1795852344801815.jpg,canal,V4,high,closed end at top-left
+980852612_1795897520507546.jpg,cypress,V1+V2,high,sheet of 2
+Plane_trees_3D_render_889a2bd4_2K.jpg,plane,V1+V2,high,sheet of 2
+Date_palm_tree_variants_rendered_71ea3cf1_2K.jpg,date_palm,V1+V2,high,sheet of 2
+Almond_tree_game_assets_4314177f_2K.jpg,almond,V1+V2,high,sheet of 2
+Hedge_flower_bed_game_asset_ad3ed3f2_2K.jpg,bed,V1+V2,high,sheet of 2 (red / purple flowers)
+Garden_shrubs_game_asset_4b192de4_2K.jpg,shrub,V1+V2,high,sheet of 2 (flowers / plain)
+Stone_lion_statues_seated_f8bb187a_2K.jpg,lion,V1+V2,high,sheet of 2
+Terracotta_clay_storage_jar_render_9dd7dcb7_2K.jpg,pot,V1,high,single variant by choice
+156382115_1795992678859051.jpg,tile_paving,P1,high,top-down 2x2 slabs
+554694391_1795993078682805.jpg,tile_paving,P2,high,top-down running bond
+678673620_1795991731978750.jpg,tile_grass,G1,medium,blade texture instead of soft patches
+Achaemenid_garden_wall_section_75d0684d_2K.jpg,wall_short,ax,high,
+Edit_image_lighting_b3bb9535_2K.jpg,wall_short,az,high,
+Ancient_garden_wall_game_asset_dee7ba95_2K.jpg,wall_tall,ax,high,
+Edit_lighting_of_wall_image_46837ada_2K.jpg,wall_tall,az,high,
+1001798403.jpg,lamp,V1+V2,high,sheet of 2 (pedestal / tripod); no flame in image
+1001798344.jpg,hedge,V1+V2+V3,high,sheet of 3 (straight / L corner / curved)

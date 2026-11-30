@@ -1,0 +1,643 @@
+{
+ "assets": [
+  {
+   "id": "corner_tower",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_corner_tower_restored.png",
+   "w": 170,
+   "h": 364,
+   "pivot": [
+    85,
+    315
+   ],
+   "expected_h": 425,
+   "h_deviation_pct": -14.4,
+   "flag": "CHECK",
+   "source": "190795711_1795847061248681.jpg"
+  },
+  {
+   "id": "terrace",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_terrace_restored.png",
+   "w": 707,
+   "h": 463,
+   "pivot": [
+    354,
+    259
+   ],
+   "expected_h": 498,
+   "h_deviation_pct": -7.0,
+   "flag": "OK",
+   "source": "392802322_1795848413003769.jpg"
+  },
+  {
+   "id": "fountain",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_fountain_restored.png",
+   "w": 990,
+   "h": 584,
+   "pivot": [
+    495,
+    298
+   ],
+   "expected_h": 751,
+   "h_deviation_pct": -22.2,
+   "flag": "CHECK",
+   "source": "693396470_1795845492292781.jpg"
+  },
+  {
+   "id": "pergola",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_pergola_restored.png",
+   "w": 707,
+   "h": 733,
+   "pivot": [
+    354,
+    529
+   ],
+   "expected_h": 702,
+   "h_deviation_pct": 4.4,
+   "flag": "OK",
+   "source": "816949780_1795847675400078.jpg"
+  },
+  {
+   "id": "kiosk",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_kiosk_restored.png",
+   "w": 339,
+   "h": 459,
+   "pivot": [
+    170,
+    361
+   ],
+   "expected_h": 457,
+   "h_deviation_pct": 0.4,
+   "flag": "OK",
+   "source": "829010481_1795848975352993.jpg"
+  },
+  {
+   "id": "bull_column",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_bull_column_restored.png",
+   "w": 160,
+   "h": 505,
+   "pivot": [
+    80,
+    476
+   ],
+   "expected_h": 500,
+   "h_deviation_pct": 1.0,
+   "flag": "OK",
+   "source": "879215575_1795849480735322.jpg"
+  },
+  {
+   "id": "palace_gate",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_palace_gate_restored.png",
+   "w": 665,
+   "h": 695,
+   "pivot": [
+    332,
+    503
+   ],
+   "expected_h": 710,
+   "h_deviation_pct": -2.1,
+   "flag": "OK",
+   "source": "90067283_1795844972944833.jpg"
+  },
+  {
+   "id": "gate",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_gate_restored.png",
+   "w": 389,
+   "h": 513,
+   "pivot": [
+    194,
+    401
+   ],
+   "expected_h": 518,
+   "h_deviation_pct": -1.0,
+   "flag": "OK",
+   "source": "981309381_1795842579871098.jpg"
+  },
+  {
+   "id": "canal_tank",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_canal_tank_restored.png",
+   "w": 226,
+   "h": 175,
+   "pivot": [
+    113,
+    110
+   ],
+   "expected_h": 171,
+   "h_deviation_pct": 2.3,
+   "flag": "OK",
+   "source": "567725178_1795869525916201.jpg"
+  },
+  {
+   "id": "canal",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_canal_v1_restored.png",
+   "w": 247,
+   "h": 155,
+   "pivot": [
+    124,
+    84
+   ],
+   "expected_h": 155,
+   "h_deviation_pct": 0.0,
+   "flag": "OK",
+   "source": "366027831_1795851398828426.jpg"
+  },
+  {
+   "id": "canal",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_canal_v2_restored.png",
+   "w": 163,
+   "h": 105,
+   "pivot": [
+    82,
+    58
+   ],
+   "expected_h": 106,
+   "h_deviation_pct": -0.9,
+   "flag": "OK",
+   "source": "127116486_1795851720556373.jpg"
+  },
+  {
+   "id": "canal",
+   "variant": "v3",
+   "state": "restored",
+   "file": "garden_canal_v3_restored.png",
+   "w": 148,
+   "h": 96,
+   "pivot": [
+    74,
+    53
+   ],
+   "expected_h": 98,
+   "h_deviation_pct": -2.0,
+   "flag": "OK",
+   "source": "679078595_1795852080764226.jpg"
+  },
+  {
+   "id": "canal",
+   "variant": "v4",
+   "state": "restored",
+   "file": "garden_canal_v4_restored.png",
+   "w": 148,
+   "h": 101,
+   "pivot": [
+    74,
+    58
+   ],
+   "expected_h": 98,
+   "h_deviation_pct": 3.1,
+   "flag": "OK",
+   "source": "88903295_1795852344801815.jpg"
+  },
+  {
+   "id": "cypress",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_cypress_v1_restored.png",
+   "w": 120,
+   "h": 403,
+   "pivot": [
+    60,
+    369
+   ],
+   "expected_h": 477,
+   "h_deviation_pct": -15.5,
+   "flag": "CHECK",
+   "source": "980852612_1795897520507546.jpg"
+  },
+  {
+   "id": "cypress",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_cypress_v2_restored.png",
+   "w": 108,
+   "h": 341,
+   "pivot": [
+    54,
+    307
+   ],
+   "expected_h": 477,
+   "h_deviation_pct": -28.5,
+   "flag": "CHECK",
+   "source": "980852612_1795897520507546.jpg"
+  },
+  {
+   "id": "plane",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_plane_v1_restored.png",
+   "w": 300,
+   "h": 453,
+   "pivot": [
+    150,
+    367
+   ],
+   "expected_h": 622,
+   "h_deviation_pct": -27.2,
+   "flag": "CHECK",
+   "source": "Plane_trees_3D_render_889a2bd4_2K.jpg"
+  },
+  {
+   "id": "plane",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_plane_v2_restored.png",
+   "w": 304,
+   "h": 456,
+   "pivot": [
+    152,
+    370
+   ],
+   "expected_h": 622,
+   "h_deviation_pct": -26.7,
+   "flag": "CHECK",
+   "source": "Plane_trees_3D_render_889a2bd4_2K.jpg"
+  },
+  {
+   "id": "date_palm",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_date_palm_v1_restored.png",
+   "w": 220,
+   "h": 351,
+   "pivot": [
+    110,
+    339
+   ],
+   "expected_h": 375,
+   "h_deviation_pct": -6.4,
+   "flag": "OK",
+   "source": "Date_palm_tree_variants_rendered_71ea3cf1_2K.jpg"
+  },
+  {
+   "id": "date_palm",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_date_palm_v2_restored.png",
+   "w": 195,
+   "h": 358,
+   "pivot": [
+    98,
+    346
+   ],
+   "expected_h": 375,
+   "h_deviation_pct": -4.5,
+   "flag": "OK",
+   "source": "Date_palm_tree_variants_rendered_71ea3cf1_2K.jpg"
+  },
+  {
+   "id": "almond",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_almond_v1_restored.png",
+   "w": 240,
+   "h": 267,
+   "pivot": [
+    120,
+    198
+   ],
+   "expected_h": 367,
+   "h_deviation_pct": -27.2,
+   "flag": "CHECK",
+   "source": "Almond_tree_game_assets_4314177f_2K.jpg"
+  },
+  {
+   "id": "almond",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_almond_v2_restored.png",
+   "w": 279,
+   "h": 261,
+   "pivot": [
+    140,
+    192
+   ],
+   "expected_h": 367,
+   "h_deviation_pct": -28.9,
+   "flag": "CHECK",
+   "source": "Almond_tree_game_assets_4314177f_2K.jpg"
+  },
+  {
+   "id": "bed",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_bed_v1_restored.png",
+   "w": 311,
+   "h": 220,
+   "pivot": [
+    156,
+    131
+   ],
+   "expected_h": 220,
+   "h_deviation_pct": 0.0,
+   "flag": "OK",
+   "source": "Hedge_flower_bed_game_asset_ad3ed3f2_2K.jpg"
+  },
+  {
+   "id": "bed",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_bed_v2_restored.png",
+   "w": 312,
+   "h": 220,
+   "pivot": [
+    156,
+    131
+   ],
+   "expected_h": 220,
+   "h_deviation_pct": 0.0,
+   "flag": "OK",
+   "source": "Hedge_flower_bed_game_asset_ad3ed3f2_2K.jpg"
+  },
+  {
+   "id": "shrub",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_shrub_v1_restored.png",
+   "w": 100,
+   "h": 106,
+   "pivot": [
+    50,
+    77
+   ],
+   "expected_h": 131,
+   "h_deviation_pct": -19.1,
+   "flag": "CHECK",
+   "source": "Garden_shrubs_game_asset_4b192de4_2K.jpg"
+  },
+  {
+   "id": "shrub",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_shrub_v2_restored.png",
+   "w": 93,
+   "h": 100,
+   "pivot": [
+    46,
+    71
+   ],
+   "expected_h": 131,
+   "h_deviation_pct": -23.7,
+   "flag": "CHECK",
+   "source": "Garden_shrubs_game_asset_4b192de4_2K.jpg"
+  },
+  {
+   "id": "lion",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_lion_v1_restored.png",
+   "w": 99,
+   "h": 145,
+   "pivot": [
+    50,
+    116
+   ],
+   "expected_h": 131,
+   "h_deviation_pct": 10.7,
+   "flag": "CHECK",
+   "source": "Stone_lion_statues_seated_f8bb187a_2K.jpg"
+  },
+  {
+   "id": "lion",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_lion_v2_restored.png",
+   "w": 99,
+   "h": 149,
+   "pivot": [
+    50,
+    120
+   ],
+   "expected_h": 131,
+   "h_deviation_pct": 13.7,
+   "flag": "CHECK",
+   "source": "Stone_lion_statues_seated_f8bb187a_2K.jpg"
+  },
+  {
+   "id": "pot",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_pot_restored.png",
+   "w": 80,
+   "h": 143,
+   "pivot": [
+    40,
+    120
+   ],
+   "expected_h": 160,
+   "h_deviation_pct": -10.6,
+   "flag": "CHECK",
+   "source": "Terracotta_clay_storage_jar_render_9dd7dcb7_2K.jpg"
+  },
+  {
+   "id": "lamp",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_lamp_v1_restored.png",
+   "w": 50,
+   "h": 108,
+   "pivot": [
+    25,
+    93
+   ],
+   "expected_h": 127,
+   "h_deviation_pct": -15.0,
+   "flag": "CHECK",
+   "source": "1001798403.jpg"
+  },
+  {
+   "id": "lamp",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_lamp_v2_restored.png",
+   "w": 50,
+   "h": 114,
+   "pivot": [
+    25,
+    99
+   ],
+   "expected_h": 127,
+   "h_deviation_pct": -10.2,
+   "flag": "CHECK",
+   "source": "1001798403.jpg"
+  },
+  {
+   "id": "hedge",
+   "variant": "v1",
+   "state": "restored",
+   "file": "garden_hedge_v1_restored.png",
+   "w": 269,
+   "h": 242,
+   "pivot": [
+    134,
+    164
+   ],
+   "expected_h": 229,
+   "h_deviation_pct": 5.7,
+   "flag": "OK",
+   "source": "1001798344.jpg"
+  },
+  {
+   "id": "hedge",
+   "variant": "v2",
+   "state": "restored",
+   "file": "garden_hedge_v2_restored.png",
+   "w": 225,
+   "h": 185,
+   "pivot": [
+    112,
+    124
+   ],
+   "expected_h": 196,
+   "h_deviation_pct": -5.6,
+   "flag": "OK",
+   "source": "1001798344.jpg"
+  },
+  {
+   "id": "hedge",
+   "variant": "v3",
+   "state": "restored",
+   "file": "garden_hedge_v3_restored.png",
+   "w": 257,
+   "h": 152,
+   "pivot": [
+    128,
+    78
+   ],
+   "expected_h": 220,
+   "h_deviation_pct": -30.9,
+   "flag": "CHECK",
+   "source": "1001798344.jpg"
+  },
+  {
+   "id": "wall_short_ax",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_wall_short_ax_restored.png",
+   "w": 396,
+   "h": 322,
+   "pivot": [
+    198,
+    207
+   ],
+   "expected_h": 327,
+   "h_deviation_pct": -1.5,
+   "flag": "OK",
+   "source": "Achaemenid_garden_wall_section_75d0684d_2K.jpg"
+  },
+  {
+   "id": "wall_short_az",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_wall_short_az_restored.png",
+   "w": 396,
+   "h": 319,
+   "pivot": [
+    198,
+    204
+   ],
+   "expected_h": 327,
+   "h_deviation_pct": -2.4,
+   "flag": "OK",
+   "source": "Edit_image_lighting_b3bb9535_2K.jpg"
+  },
+  {
+   "id": "wall_tall_ax",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_wall_tall_ax_restored.png",
+   "w": 396,
+   "h": 456,
+   "pivot": [
+    198,
+    341
+   ],
+   "expected_h": 474,
+   "h_deviation_pct": -3.8,
+   "flag": "OK",
+   "source": "Ancient_garden_wall_game_asset_dee7ba95_2K.jpg"
+  },
+  {
+   "id": "wall_tall_az",
+   "variant": null,
+   "state": "restored",
+   "file": "garden_wall_tall_az_restored.png",
+   "w": 396,
+   "h": 447,
+   "pivot": [
+    198,
+    332
+   ],
+   "expected_h": 474,
+   "h_deviation_pct": -5.7,
+   "flag": "OK",
+   "source": "Edit_lighting_of_wall_image_46837ada_2K.jpg"
+  }
+ ],
+ "tiles": [
+  {
+   "id": "tile_paving_p1",
+   "files": [
+    "tile_paving_p1_square1024.png",
+    "tile_paving_p1_diamond283x163.png",
+    "tile_paving_p1_diamond566x326.png"
+   ],
+   "w": 283,
+   "h": 163,
+   "pivot": [
+    141,
+    81
+   ],
+   "seamless_numeric": false
+  },
+  {
+   "id": "tile_paving_p2",
+   "files": [
+    "tile_paving_p2_square1024.png",
+    "tile_paving_p2_diamond283x163.png",
+    "tile_paving_p2_diamond566x326.png"
+   ],
+   "w": 283,
+   "h": 163,
+   "pivot": [
+    141,
+    81
+   ],
+   "seamless_numeric": true
+  },
+  {
+   "id": "tile_grass_g1",
+   "files": [
+    "tile_grass_g1_square1024.png",
+    "tile_grass_g1_diamond283x163.png",
+    "tile_grass_g1_diamond566x326.png"
+   ],
+   "w": 283,
+   "h": 163,
+   "pivot": [
+    141,
+    81
+   ],
+   "seamless_numeric": false
+  }
+ ]
+}
